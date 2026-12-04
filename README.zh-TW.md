@@ -8,7 +8,8 @@
 
 - **Public Leaderboard**：`#62 / 7,142`（`0.22`）
 - **Private Leaderboard**：`#3,346 / 7,142`（`0.13`，`46.85%`；未勾選提交最高達私榜 `0.18` 與 `0.17`）
-- **復盤長文**：[English Writeup (`WRITEUP_EN.md`)](writeup/WRITEUP_EN.md) · [中文復盤 (`WRITEUP_ZH.md`)](writeup/WRITEUP_ZH.md)
+- **Kaggle 官方 Writeup**：[Public #62 to Private #3,346: 29 identical-zip repeats across 9 configs](https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/public-62-to-private-3346-29-identical-zip-rep)
+- **復盤原文**：[English (`WRITEUP_EN.md`)](writeup/WRITEUP_EN.md) · [中文復盤 (`WRITEUP_ZH.md`)](writeup/WRITEUP_ZH.md)
 
 ---
 

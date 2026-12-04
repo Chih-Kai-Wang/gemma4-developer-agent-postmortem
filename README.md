@@ -8,7 +8,8 @@ An empirical post-mortem and reproducible dataset from **52 Kaggle submissions**
 
 - **Public Leaderboard**: `#62 / 7,142` (`0.22`)
 - **Private Leaderboard**: `#3,346 / 7,142` (`0.13`, `46.85%`; unselected runs reached `0.18` and `0.17`)
-- **Writeups**: [English Writeup (`WRITEUP_EN.md`)](writeup/WRITEUP_EN.md) · [中文复盘 (`WRITEUP_ZH.md`)](writeup/WRITEUP_ZH.md)
+- **Kaggle Solution Writeup**: [Public #62 to Private #3,346: 29 identical-zip repeats across 9 configs](https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/public-62-to-private-3346-29-identical-zip-rep)
+- **Writeup Sources**: [English (`WRITEUP_EN.md`)](writeup/WRITEUP_EN.md) · [中文复盘 (`WRITEUP_ZH.md`)](writeup/WRITEUP_ZH.md)
 
 ---
 
