@@ -6,10 +6,21 @@ English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
 
 An empirical post-mortem and reproducible dataset from **52 Kaggle submissions** (**46 valid normal-bytes runs**, including **29 byte-identical replicates across 9 fixed configurations**) in the [Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent).
 
-- **Public Leaderboard**: `#62 / 7,142` (`0.22`)
-- **Private Leaderboard**: `#3,346 / 7,142` (`0.13`, `46.85%`; unselected runs reached `0.18` and `0.17`)
-- **Kaggle Solution Writeup**: [Public #62 to Private #3,346: 29 identical-zip repeats across 9 configs](https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/public-62-to-private-3346-29-identical-zip-rep)
-- **Writeup Sources**: [English (`WRITEUP_EN.md`)](writeup/WRITEUP_EN.md) · [中文复盘 (`WRITEUP_ZH.md`)](writeup/WRITEUP_ZH.md)
+## Competition Profile & Final Results
+
+| Item | Details |
+|---|---|
+| **Competition** | [Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent) (Kaggle Featured · `$75,000` prize pool) |
+| **Timeline & Role** | `2026-10` – `2026-12-02` · Solo competitor (`Chih-Kai Wang` / `f0909172434`) |
+| **Final Private Leaderboard** | **`#3,346 / 7,142`** (`Top 46.85%`, Private score `0.13`; unselected submissions reached `0.18` Silver-line equivalent and `0.17`) |
+| **Public Leaderboard Peak** | **`#62 / 7,142`** (`0.22`) |
+| **Experimental Scale** | `52` formal submissions (`46` valid normal-bytes runs; `29` byte-identical SHA-256 replicates across `9` fixed configs) |
+| **Published Writeup** | [Kaggle Solution Writeup (`#765064`)](https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/public-62-to-private-3346-29-identical-zip-rep) · Sources: [`WRITEUP_EN.md`](writeup/WRITEUP_EN.md) / [`WRITEUP_ZH.md`](writeup/WRITEUP_ZH.md) |
+
+**Key Technical Takeaways:**
+- Demonstrated statistically significant split overfitting across 9 replicate configs: clean `arm-hh` (`0.160` Private) beat all 15 skill/tool-augmented variants (`0.1287`, `+0.0313`, exact permutation `p = 0.0049`) and beat `arm-hh-tp` (`0.120`, zero overlap, `p = 0.0079`).
+- Proved the `N = 58` truncated grid (`floor(100*k/58)/100`) on both full 7,142-team leaderboards and measured live 31B L4x4 non-determinism at `temperature = 0.0` (`0.10` vs `0.18` Public; `0.13` vs `0.18` Private).
+- Open-sourced reproducible statistical analysis (`scripts/analyze_variance.py`), Bayesian shrinkage + VOI selection script (`scripts/gemma_posterior.py`), and a zero-purchased-GPU, idempotent multi-model engineering workflow.
 
 ---
 

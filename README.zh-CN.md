@@ -6,10 +6,21 @@
 
 本仓库整理自 [Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent) 的 **52 次正式提交记录**（其中 **46 次为正常输出有效提交**，包含 **横跨 9 种固定配置的 29 次完全同字节（同 SHA-256）重复提交**），提供可完整复现的统计检验脚本、公私榜汇总分布与自研配置。
 
-- **Public Leaderboard**: `#62 / 7,142`（`0.22`）
-- **Private Leaderboard**: `#3,346 / 7,142`（`0.13`，`46.85%`；未勾选提交最高达私榜 `0.18` 与 `0.17`）
-- **Kaggle 官方 Writeup**: [Public #62 to Private #3,346: 29 identical-zip repeats across 9 configs](https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/public-62-to-private-3346-29-identical-zip-rep)
-- **复盘原文**: [English (`WRITEUP_EN.md`)](writeup/WRITEUP_EN.md) · [中文复盘 (`WRITEUP_ZH.md`)](writeup/WRITEUP_ZH.md)
+## 赛事履历与最终成绩
+
+| 项目 | 详情 |
+|---|---|
+| **比赛名称** | [Google - The Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent)（Kaggle Featured · 总奖金 `$75,000`） |
+| **参赛时间与身份** | `2026-10` – `2026-12-02` · 单人参赛（`Chih-Kai Wang` / `f0909172434`） |
+| **最终私榜成绩** | **`#3,346 / 7,142`**（`Top 46.85%`，私榜 `0.13`；未勾选提交最高达私榜 `0.18` 银牌线与 `0.17`） |
+| **公榜峰值排名** | **`#62 / 7,142`**（`0.22`） |
+| **实验规模** | `52` 次正式提交（`46` 次正常输出有效提交；横跨 `9` 种固定配置的 `29` 次同 SHA-256 重复提交） |
+| **官方 Writeup** | [Kaggle Solution Writeup (`#765064`)](https://www.kaggle.com/competitions/gemma-4-developer-agent/writeups/public-62-to-private-3346-29-identical-zip-rep) · 原稿：[`WRITEUP_EN.md`](writeup/WRITEUP_EN.md) / [`WRITEUP_ZH.md`](writeup/WRITEUP_ZH.md) |
+
+**核心技术总结（简历速查）：**
+- 在 9 组同字节重复配置上证实了统计显著的跨分割过拟合：简洁基准 `arm-hh`（私榜 `0.160`）显著优于全部 15 次加装 Skill／工具限制的变体（`0.1287`，`+0.0313`，精确置换检验 `p = 0.0049`），且与 `arm-hh-tp`（`0.120`）完全零重叠（`p = 0.0079`）。
+- 在两份完整 7,142 队排行榜上证明每半 `N = 58` 题的截断格点规则（`floor(100*k/58)/100`），并实测了线上 31B L4x4 在 `temperature = 0.0` 下的非决定性波动（公榜 `0.10` vs `0.18`、私榜 `0.13` vs `0.18`）。
+- 开源可复现统计分析脚本（`scripts/analyze_variance.py`）、赛中实际执行的贝叶斯收缩 + VOI 选单脚本（`scripts/gemma_posterior.py`），以及零加购 GPU 集群的幂等跨模型 AI 工程管线。
 
 ---
 
