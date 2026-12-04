@@ -1,0 +1,53 @@
+{
+  "competition": "gemma-4-developer-agent",
+  "observed_utc": "2026-12-04T22:14:24Z",
+  "total_teams": 7142,
+  "inferred_split_sizes": {
+    "public": 58,
+    "private": 58,
+    "truncation_formula": "floor(100*k/58)/100"
+  },
+  "medal_cutoffs_approx": {
+    "gold_top_n": 24,
+    "gold_private_score": 0.2,
+    "silver_top_n": 357,
+    "silver_private_score": 0.17,
+    "bronze_top_n": 714,
+    "bronze_private_score": 0.17
+  },
+  "public_leaderboard_histogram": {
+    "0.25": 1,
+    "0.24": 21,
+    "0.22": 156,
+    "0.20": 793,
+    "0.18": 1439,
+    "0.17": 1282,
+    "0.15": 916,
+    "0.13": 550,
+    "0.12": 344,
+    "0.10": 286,
+    "0.08": 276,
+    "0.06": 249,
+    "0.05": 267,
+    "0.03": 228,
+    "0.01": 114,
+    "0.00": 220
+  },
+  "private_leaderboard_histogram": {
+    "0.34": 1,
+    "0.22": 3,
+    "0.20": 37,
+    "0.18": 253,
+    "0.17": 954,
+    "0.15": 1694,
+    "0.13": 1441,
+    "0.12": 742,
+    "0.10": 342,
+    "0.08": 230,
+    "0.06": 252,
+    "0.05": 347,
+    "0.03": 267,
+    "0.01": 197,
+    "0.00": 382
+  }
+}

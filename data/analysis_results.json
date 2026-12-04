@@ -1,0 +1,476 @@
+{
+  "lattice_check": {
+    "our_public_scores": {
+      "truncated": [
+        58
+      ],
+      "rounded": [
+        60
+      ]
+    },
+    "our_private_scores": {
+      "truncated": [
+        58
+      ],
+      "rounded": [
+        60
+      ]
+    },
+    "all_public_lb_scores": {
+      "truncated": [
+        58
+      ],
+      "rounded": []
+    },
+    "all_private_lb_scores": {
+      "truncated": [
+        58
+      ],
+      "rounded": []
+    }
+  },
+  "overall_valid_runs": {
+    "n_valid": 46,
+    "pub_mean": 0.1539,
+    "pub_sd": 0.0274,
+    "priv_mean": 0.1274,
+    "priv_sd": 0.0251,
+    "mean_shift_priv_minus_pub": -0.0265,
+    "pearson_r_disp": 0.3035,
+    "spearman_rho_disp": 0.2471,
+    "pearson_r_exact_k": 0.3128
+  },
+  "replicate_summary": {
+    "n_groups": 9,
+    "n_replicates_total": 29,
+    "pooled_within_sd_pub_disp": 0.0258,
+    "pooled_within_sd_priv_disp": 0.0187,
+    "pooled_within_sd_pub_exact": 0.0267,
+    "pooled_within_sd_priv_exact": 0.0194,
+    "df": 20,
+    "within_config_pub_priv_r": -0.0933
+  },
+  "replicate_groups": [
+    {
+      "config_group": "arm-hhc-skill",
+      "n": 7,
+      "pub_scores": [
+        0.22,
+        0.2,
+        0.15,
+        0.17,
+        0.17,
+        0.15,
+        0.13
+      ],
+      "priv_scores": [
+        0.13,
+        0.12,
+        0.12,
+        0.13,
+        0.13,
+        0.13,
+        0.17
+      ],
+      "pub_k": [
+        13,
+        12,
+        9,
+        10,
+        10,
+        9,
+        8
+      ],
+      "priv_k": [
+        8,
+        7,
+        7,
+        8,
+        8,
+        8,
+        10
+      ],
+      "pub_mean": 0.17,
+      "pub_sd": 0.0311,
+      "priv_mean": 0.1329,
+      "priv_sd": 0.017,
+      "pub_mean_exact": 0.1749,
+      "priv_mean_exact": 0.1379,
+      "shift_mean": -0.0371
+    },
+    {
+      "config_group": "arm-hh-tp",
+      "n": 5,
+      "pub_scores": [
+        0.2,
+        0.17,
+        0.17,
+        0.17,
+        0.17
+      ],
+      "priv_scores": [
+        0.1,
+        0.13,
+        0.12,
+        0.13,
+        0.12
+      ],
+      "pub_k": [
+        12,
+        10,
+        10,
+        10,
+        10
+      ],
+      "priv_k": [
+        6,
+        8,
+        7,
+        8,
+        7
+      ],
+      "pub_mean": 0.176,
+      "pub_sd": 0.0134,
+      "priv_mean": 0.12,
+      "priv_sd": 0.0122,
+      "pub_mean_exact": 0.1793,
+      "priv_mean_exact": 0.1241,
+      "shift_mean": -0.056
+    },
+    {
+      "config_group": "arm-hh",
+      "n": 4,
+      "pub_scores": [
+        0.18,
+        0.18,
+        0.15,
+        0.17
+      ],
+      "priv_scores": [
+        0.17,
+        0.15,
+        0.17,
+        0.15
+      ],
+      "pub_k": [
+        11,
+        11,
+        9,
+        10
+      ],
+      "priv_k": [
+        10,
+        9,
+        10,
+        9
+      ],
+      "pub_mean": 0.17,
+      "pub_sd": 0.0141,
+      "priv_mean": 0.16,
+      "priv_sd": 0.0115,
+      "pub_mean_exact": 0.1767,
+      "priv_mean_exact": 0.1638,
+      "shift_mean": -0.01
+    },
+    {
+      "config_group": "arm-hh-rc",
+      "n": 3,
+      "pub_scores": [
+        0.17,
+        0.17,
+        0.17
+      ],
+      "priv_scores": [
+        0.13,
+        0.15,
+        0.12
+      ],
+      "pub_k": [
+        10,
+        10,
+        10
+      ],
+      "priv_k": [
+        8,
+        9,
+        7
+      ],
+      "pub_mean": 0.17,
+      "pub_sd": 0.0,
+      "priv_mean": 0.1333,
+      "priv_sd": 0.0153,
+      "pub_mean_exact": 0.1724,
+      "priv_mean_exact": 0.1379,
+      "shift_mean": -0.0367
+    },
+    {
+      "config_group": "arm-hh-t0",
+      "n": 2,
+      "pub_scores": [
+        0.18,
+        0.1
+      ],
+      "priv_scores": [
+        0.18,
+        0.13
+      ],
+      "pub_k": [
+        11,
+        6
+      ],
+      "priv_k": [
+        11,
+        8
+      ],
+      "pub_mean": 0.14,
+      "pub_sd": 0.0566,
+      "priv_mean": 0.155,
+      "priv_sd": 0.0354,
+      "pub_mean_exact": 0.1466,
+      "priv_mean_exact": 0.1638,
+      "shift_mean": 0.015
+    },
+    {
+      "config_group": "arm-cave",
+      "n": 2,
+      "pub_scores": [
+        0.18,
+        0.15
+      ],
+      "priv_scores": [
+        0.17,
+        0.13
+      ],
+      "pub_k": [
+        11,
+        9
+      ],
+      "priv_k": [
+        10,
+        8
+      ],
+      "pub_mean": 0.165,
+      "pub_sd": 0.0212,
+      "priv_mean": 0.15,
+      "priv_sd": 0.0283,
+      "pub_mean_exact": 0.1724,
+      "priv_mean_exact": 0.1552,
+      "shift_mean": -0.015
+    },
+    {
+      "config_group": "arm-hh-no-c12",
+      "n": 2,
+      "pub_scores": [
+        0.17,
+        0.13
+      ],
+      "priv_scores": [
+        0.12,
+        0.13
+      ],
+      "pub_k": [
+        10,
+        8
+      ],
+      "priv_k": [
+        7,
+        8
+      ],
+      "pub_mean": 0.15,
+      "pub_sd": 0.0283,
+      "priv_mean": 0.125,
+      "priv_sd": 0.0071,
+      "pub_mean_exact": 0.1552,
+      "priv_mean_exact": 0.1293,
+      "shift_mean": -0.025
+    },
+    {
+      "config_group": "arm-hh-clean",
+      "n": 2,
+      "pub_scores": [
+        0.15,
+        0.18
+      ],
+      "priv_scores": [
+        0.1,
+        0.13
+      ],
+      "pub_k": [
+        9,
+        11
+      ],
+      "priv_k": [
+        6,
+        8
+      ],
+      "pub_mean": 0.165,
+      "pub_sd": 0.0212,
+      "priv_mean": 0.115,
+      "priv_sd": 0.0212,
+      "pub_mean_exact": 0.1724,
+      "priv_mean_exact": 0.1207,
+      "shift_mean": -0.05
+    },
+    {
+      "config_group": "arm-hh-c14",
+      "n": 2,
+      "pub_scores": [
+        0.15,
+        0.1
+      ],
+      "priv_scores": [
+        0.08,
+        0.13
+      ],
+      "pub_k": [
+        9,
+        6
+      ],
+      "priv_k": [
+        5,
+        8
+      ],
+      "pub_mean": 0.125,
+      "pub_sd": 0.0354,
+      "priv_mean": 0.105,
+      "priv_sd": 0.0354,
+      "pub_mean_exact": 0.1293,
+      "priv_mean_exact": 0.1121,
+      "shift_mean": -0.02
+    }
+  ],
+  "permutation_tests": {
+    "arm_hh_vs_arm_hh_tp_private": {
+      "n_a": 4,
+      "n_b": 5,
+      "mean_a": 0.16,
+      "mean_b": 0.12,
+      "obs_diff": 0.04,
+      "n_permutations": 126,
+      "p_one_sided": 0.007937,
+      "p_two_sided": 0.007937
+    },
+    "arm_hh_vs_arm_hh_tp_shift": {
+      "n_a": 4,
+      "n_b": 5,
+      "mean_a": -0.01,
+      "mean_b": -0.056,
+      "obs_diff": 0.046,
+      "n_permutations": 126,
+      "p_one_sided": 0.007937,
+      "p_two_sided": 0.007937
+    },
+    "arm_hh_vs_arm_hhc_skill_private": {
+      "n_a": 4,
+      "n_b": 7,
+      "mean_a": 0.16,
+      "mean_b": 0.132857,
+      "obs_diff": 0.027143,
+      "n_permutations": 330,
+      "p_one_sided": 0.027273,
+      "p_two_sided": 0.045455
+    },
+    "arm_hh_vs_all_augmented_private": {
+      "n_a": 4,
+      "n_b": 15,
+      "mean_a": 0.16,
+      "mean_b": 0.128667,
+      "obs_diff": 0.031333,
+      "n_permutations": 3876,
+      "p_one_sided": 0.004902,
+      "p_two_sided": 0.004902
+    },
+    "arm_hh_vs_all_augmented_shift": {
+      "n_a": 4,
+      "n_b": 15,
+      "mean_a": -0.01,
+      "mean_b": -0.043333,
+      "obs_diff": 0.033333,
+      "n_permutations": 3876,
+      "p_one_sided": 0.04515,
+      "p_two_sided": 0.075851
+    }
+  },
+  "retrospective_pairs": [
+    {
+      "label": "Actual selected: 2x arm-hhc-skill (57613013 + 57646439)",
+      "ids": [
+        57613013,
+        57646439
+      ],
+      "public_best": 0.22,
+      "private_best": 0.13,
+      "priv_scores": [
+        0.13,
+        0.12
+      ]
+    },
+    {
+      "label": "Diversified: hhc-skill + arm-hh (57613013 + 57139793)",
+      "ids": [
+        57613013,
+        57139793
+      ],
+      "public_best": 0.22,
+      "private_best": 0.17,
+      "priv_scores": [
+        0.13,
+        0.17
+      ]
+    },
+    {
+      "label": "Diversified: hhc-skill + arm-cave (57613013 + 57414171)",
+      "ids": [
+        57613013,
+        57414171
+      ],
+      "public_best": 0.22,
+      "private_best": 0.17,
+      "priv_scores": [
+        0.13,
+        0.17
+      ]
+    },
+    {
+      "label": "Diversified: hhc-skill + arm-hh-t0 (57613013 + 58073595)",
+      "ids": [
+        57613013,
+        58073595
+      ],
+      "public_best": 0.22,
+      "private_best": 0.18,
+      "priv_scores": [
+        0.13,
+        0.18
+      ]
+    },
+    {
+      "label": "Diversified: hhc-skill + arm-hh-tp (57613013 + 57849515)",
+      "ids": [
+        57613013,
+        57849515
+      ],
+      "public_best": 0.22,
+      "private_best": 0.13,
+      "priv_scores": [
+        0.13,
+        0.1
+      ]
+    },
+    {
+      "label": "Oracle public top-2: 57613013 + 57646439",
+      "ids": [
+        57613013,
+        57646439
+      ],
+      "public_best": 0.22,
+      "private_best": 0.13,
+      "priv_scores": [
+        0.13,
+        0.12
+      ]
+    }
+  ],
+  "all_valid_pairs_count": 1035,
+  "all_valid_pairs_frac_ge_017": 0.2077
+}

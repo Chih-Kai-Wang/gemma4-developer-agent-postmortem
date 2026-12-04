@@ -1,0 +1,6 @@
+# gemma-v2 arm C (4.5 min). Caps sized for N<=150 hidden tasks under the 12 h sequential limit.
+evaluation:
+  timeout_seconds: 120
+  max_tool_calls: 60
+  max_time_minutes: 4.5
+  max_turns: 60
